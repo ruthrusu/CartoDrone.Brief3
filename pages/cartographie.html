@@ -11,7 +11,7 @@
 </head>
 <body>
   <header>
-    <a href="../index.html">CartoDrone</a>
+    <img src="images/logo.jpeg" alt="Logo">
     <nav aria-label="Menu principal">
       <ul>
         <li><a href="../index.html">Accueil</a></li>
@@ -26,14 +26,65 @@
   </header>
 
   <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <!-- Section 1 Accroche page cartographie-->
+     <section class="cartographie1">
+      <div>        
+        <h1>Cartographie de la parcelle par drone</h1>
+        <a href="pages/fosse.html">Etape suivante →</a>
+     </div>
+     <div>
+      <video></video>
+     </div>
+    </section>
 
-    <!-- TODO :
-      Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
-      planification de la mission, collecte, traitement, carte obtenue et surface.
-      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-cartographie.md.
-    -->
+    <!-- Section 2 Introduction -->
+
+    <section class="introduction">
+      <p>La cartographie par drone repose sur une méthode précise, composée de cinq étapes complémentaires. De la préparation de la mission à l'exportation des cartes finales, chaque étape joue un rôle essentiel dans la qualité et la fiabilité du résultat. Ce guide vous présente pas à pas le déroulement complet d'une mission de cartographie.</p>
+    </section>
+    <img src="images/etape.png" alt="image des étapes">
+    <div></div>
+
+    <!-- Section 3 steps cartographie -->
+
+    <section class="cartographietapes">
+      <div>
+        <img src="images/cartotape1.png" alt="Image de 01">
+        <p>
+          <h4><span>Prépa</span>rer la mission </h4>
+          <p>Avant tout vol, la mission doit être planifiée : définir la zone à cartographier, tracer le parcours du drone, vérifier la météo et s'assurer que le vol respecte le cadre légal. Une bonne planification garantit un vol sûr et des données complètes.</p>
+        </p>
+      </div>
+      <div>
+        <img src="images/cartotape2.png" alt="Image de 02">
+        <p>    
+          <h4><span>Colle</span>cte</h4>
+          <p>La collecte se fait en deux temps. D'abord, des points de contrôle au sol sont placés sur la zone et leurs coordonnées sont mesurées au GPS Garmin. Ensuite, le drone survole la parcelle en grille et prend des photos à intervalles réguliers pour couvrir toute la zone.</p>
+        </p>         
+      </div>
+      <div>
+        <img src="images/cartotape3.png" alt="Image de 03">
+        <p>
+          <h4><span>Trait</span>ement</h4>
+          <p>Les photos collectées sont importées et traitées sous QGIS. Les images sont assemblées, géoréférencées grâce aux points de contrôle et corrigées pour obtenir une représentation fidèle du terrain. C'est à cette étape que les photos brutes deviennent des données exploitables.</p>
+        </p> 
+      </div>
+      <div>
+        <img src="images/cartotape4.png" alt="Image de 04">
+        <p>
+          <h4><span>Carte</span>obtenue</h4>
+          <p>Le traitement permet d'obtenir la carte finale, généralement sous forme d'orthomosaïque : une image aérienne précise et géoréférencée de la parcelle. La carte est ensuite vérifiée : netteté, cohérence et précision, avant d'être validée.</p>
+        </p> 
+      </div>
+      <div>
+        <img src="images/cartotape5.png" alt="Image de 05">
+        <p>
+          <h4><span>Surfa</span>ce</h4>
+          <p>À partir de la carte obtenue, la surface de la parcelle est calculée directement sous QGIS. Cette mesure précise permet de connaître la superficie réelle du terrain, utile pour la gestion, l'aménagement ou la prise de décision.</p>
+        </p> 
+      </div>            
+    </section>
+
   </main>
 
   <footer>

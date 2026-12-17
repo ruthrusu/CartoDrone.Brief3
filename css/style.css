@@ -1,25 +1,3 @@
-/* =========================================================
-   CartoDrone — feuille de style (À ÉCRIRE)
-   Une seule feuille pour toutes les pages.
-
-   Règle du brief : aucun framework ni bibliothèque CSS
-   (pas de Bootstrap, Tailwind, Bulma…).
-
-   Conseils :
-   - partez de VOTRE maquette : couleurs, polices, espacements ;
-   - déclarez votre charte graphique en variables dans :root
-     (--couleur-principale, --police-titres…) et réutilisez-les ;
-   - écrivez d'abord pour le téléphone (mobile first), puis ajoutez
-     vos points de rupture dans la section RESPONSIVE
-     avec @media (min-width: …) ;
-   - respectez « réduire les animations » (prefers-reduced-motion) ;
-   - les classes ajoutées par le JavaScript (.ouvert, .actif…)
-     sont listées ici, en commentaire, pour s'y retrouver.
-   ========================================================= */
-
-/* ===== VARIABLES : charte graphique ===== */
-
-
 /* ===== BASE ===== */
 
 
@@ -36,3 +14,313 @@
 
 
 /* ===== RESPONSIVE ===== */
+
+/* ===== CartoDrone : page d'accueil ===== */
+
+:root {
+  --orange: #DA7823;
+  --vert: #3BA33B;
+  --vert-clair: #D5F8D5;
+  --orange-clair: #EDC8A1;
+  --texte: #141414;
+  --titre: sans-serif;
+}
+
+* {
+  box-sizing:border-box;
+  margin: 0;
+  padding:0;
+}
+
+header{
+  display:flex;
+  justify-content: space-between;
+  background: white;
+  box-shadow: 0 10px 8px -8px rgba(0, 0, 0, 0.50);
+  border-radius: 0px 0px 15px 15px;
+  margin-left:25px;
+  margin-right:25px;
+  padding-left:15px;
+  padding-right:15px;  
+}
+
+nav{
+  display: flex;
+  gap:30px;
+  margin-top:15px;
+}
+nav a{
+  color:black;
+  text-decoration:none; 
+}
+
+img {
+  max-width:100%;
+}
+
+nav a:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset:3px;
+}
+
+/* ===== Section 1 : accroche ===== */
+.accrocheaccueil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 60px 40px;
+}
+
+.accrocheaccueil1 {
+  flex: 0 1 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left:20px;
+}
+
+.accrocheaccueil1 p {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.accrocheaccueil1 > img {
+  width: 400px;
+  height:auto;
+  margin: 6px 0 12px;
+}
+
+.accrocheaccueil1 p:nth-of-type(3) {
+  font-size: 16px;
+  font-weight: 400;
+  text-align: center;
+  max-width: 400px;
+  margin-top: 20px;
+}
+
+.accrocheaccueil1 p:last-child {
+  align-self: center;
+  margin-top: 30px;
+  padding: 16px 28px;
+  font-size: 16px;
+  color: #fff;
+  background: var(--orange);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform .2s;
+}
+
+.accrocheaccueil1 p:last-child:hover {
+  transform: translateY(-3px);
+}
+
+.accrocheaccueil > img {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 760px;
+  height: auto;
+}
+
+/* ===== Section 2 : pour qui ? ===== */
+.pourqui {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 100px;
+  padding: 160px 40px 120px;
+  overflow: hidden;
+  background-image: url(../images/terresectionnee.jpeg);
+}
+
+.pourqui::before {
+  content: "";
+  position: absolute;
+  top: -100px;
+  left: -20%;
+  width: 140%;
+  height:160px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.pourqui::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 45px;
+  background: radial-gradient(ellipse 72% 100% at 50% 0, transparent 99%, #fff 100%);
+}
+
+.onglet1, .onglet2 {
+  position: relative;
+  z-index: 1;
+  flex: 0 1 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+}
+
+#pourqui1, #pourqui2 {
+  flex: 1;
+  width: 100%;
+  padding: 24px 30px;
+  background: #fff;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+#pourqui1{
+  border: 5px solid var(--vert-clair);
+
+}
+
+#pourqui2 {
+  border: 5px solid var(--orange-clair);
+}
+
+
+.pourqui0 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+.pourqui0 img {
+  width:130px;
+  height:80px;
+  object-fit:contain;
+}
+.pourqui0 p {
+  flex:1;
+  text-align:center;
+}
+
+.onglet1 > div:last-child a,
+.onglet2 > div:last-child a {
+  display: inline-block;
+  min-width: 260px;
+  padding: 12px 24px;
+  text-align: center;
+  font-weight: 700;
+  color: #fff;
+  border: 1px solid #fff;
+  text-decoration:none;
+  border-radius: 12px;
+  transition: background .2s, color .2s;
+}
+
+.onglet1 > div:last-child a:hover,
+.onglet2 > div:last-child a:hover {
+  background: #fff;
+  color: var(--texte);
+}
+
+/* ===== Section 3 : menu ===== */
+.barreorange {
+  height: 45px;
+  margin-top: 30px;
+  background-color: #DA7823;
+}
+
+.barreorange + p {
+  margin: 40px 20px;
+  text-align: center;
+  font-family: var(--titre);
+  font-size: 32px;
+}
+
+.cartes {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  padding: 20px 40px 100px;
+}
+
+.cartes > div {
+  flex: 0 1 320px;
+  height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+  padding: 24px;
+  text-align: center;
+  color: #fff;
+  border: 4px solid #DA7823;
+  border-radius: 16px;
+  background-size: cover;
+  background-position: center;
+  transition: transform .25s;
+}
+
+.cartes > div:hover {
+  transform: translateY(-8px);
+}
+
+.cartes > div:nth-child(2) {
+  margin-top:55px;
+}
+
+.cartes > div:nth-child(1) {
+  background-image: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.45)), url(../images/cartographie.jpg);
+}
+.cartes > div:nth-child(2) {
+  background-image: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.45)), url(../images/fossepedologique.jpeg);
+}
+.cartes > div:nth-child(3) {
+  background-image: linear-gradient(rgba(0,0,0,.25), rgba(0,0,0,.45)), url(../images/analysesol.jpeg);
+}
+
+.cartes h4 {
+  font-family: var(--titre);
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 1.1;
+}
+
+.cartes p { 
+  font-size: 15px; 
+}
+
+.cartes a {
+  position: absolute;
+  bottom: 40px;
+  padding: 10px 26px;
+  font-weight: 700;
+  color: black;
+  background: #fff;
+  border: 3px solid var(--vert);
+  border-radius: 10px;
+  text-decoration:none;
+}
+
+@media (hover: hover) {
+  .cartes p { opacity: 0; transition: opacity .25s; }
+  .cartes > div:hover p,
+  .cartes > div:focus-within p { opacity: 1; }
+}
+
+footer div{
+  width:fit-content;
+  height: 60px;
+  margin-top: 30px;
+  background-color: var(--orange);  
+}
+/* ===== Responsive Tablette et téléphone ===== */
+@media (max-width: 900px) {
+ 
